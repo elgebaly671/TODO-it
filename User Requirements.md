@@ -1,4 +1,4 @@
-**User Story:** *As a guest user, I want to be able login/register to the app*
+**User Story:** *As a guest user, I want to be able login/register to the app.*
 
 **User Requirements**:
     - **USRM-001**: Ability to register/login using my google credentials
